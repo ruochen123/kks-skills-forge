@@ -1,0 +1,1586 @@
+Split: 13 train, 7 test (holdout=0.4)
+
+============================================================
+Iteration 1/5
+Description: 国内期货量化分析：实时行情、技术指标、策略回测（backtrader）、飞书报告推送。数据源 AKShare，覆盖上期所/大商所/郑商所/中金所。
+============================================================
+Train: 15/39 correct, precision=100% recall=0% accuracy=38% (56.2s)
+  [FAIL] rate=0/3 expected=True: 对比一下ma_cross和turtle策略在铁矿石上的回测结果
+  [FAIL] rate=0/3 expected=True: 盘中分析一下螺纹钢
+  [FAIL] rate=0/3 expected=True: 我现在盯盘，帮我查一下自选品种的行情
+  [FAIL] rate=0/3 expected=True: 今天期货市场整体怎么样？给我一个概览
+  [FAIL] rate=0/3 expected=True: 黄金期货现在超买了吗？帮我看看AU的RSI
+  [FAIL] rate=0/3 expected=True: 帮我看看螺纹钢现在什么价格，还有铁矿石
+  [FAIL] rate=0/3 expected=True: 分析一下RB的技术面，看看RSI、MACD这些指标
+  [FAIL] rate=0/3 expected=True: 分析一下大豆最近的走势，有没有交易机会
+  [PASS] rate=0/3 expected=False: 帮我配置一下CTP期货交易接口的代码
+  [PASS] rate=0/3 expected=False: 今天A股大盘怎么样？上证指数到多少了
+  [PASS] rate=0/3 expected=False: 我想了解期货市场的基础知识，什么是保证金？
+  [PASS] rate=0/3 expected=False: 帮我分析一下茅台这只股票的技术面
+  [PASS] rate=0/3 expected=False: 我想开一个期货账户，需要什么条件和流程？
+Test : 6/21 correct, precision=100% recall=0% accuracy=29% (0.0s)
+  [FAIL] rate=0/3 expected=True: 螺纹钢的季节性规律是什么？适合哪个月做多
+  [FAIL] rate=0/3 expected=True: 帮我生成一份今天的期货日报，重点看黑色系
+  [FAIL] rate=0/3 expected=True: 我想回测一个双均线交叉策略在螺纹钢上的表现
+  [FAIL] rate=0/3 expected=True: 有哪些期货品种代码可以查？给我列一下化工类的
+  [FAIL] rate=0/3 expected=True: 大豆用 5 日和 20 日均线交叉做交易是否有效
+  [PASS] rate=0/3 expected=False: 帮我写一个Python脚本，用yfinance下载美股历史数据
+  [PASS] rate=0/3 expected=False: 什么是期权？认购和认沽怎么区分？
+
+Improving description...
+Proposed (51.0s): 当用户需要查询国内期货的行情和价格、分析技术面、对比策略回测、查看盘中走势或获取市场概览时使用。涵盖螺纹钢（RB）、铁矿石（I）、黄金（AU）、大豆等品种，支持实时报价、RSI/MACD技术指标分析、ma_cross/turtle等策略回测对比、日报生成。仅用于期货分析，不处理股票、基金。
+
+============================================================
+Iteration 2/5
+Description: 当用户需要查询国内期货的行情和价格、分析技术面、对比策略回测、查看盘中走势或获取市场概览时使用。涵盖螺纹钢（RB）、铁矿石（I）、黄金（AU）、大豆等品种，支持实时报价、RSI/MACD技术指标分析、ma_cross/turtle等策略回测对比、日报生成。仅用于期货分析，不处理股票、基金。
+============================================================
+Train: 15/39 correct, precision=100% recall=0% accuracy=38% (55.1s)
+  [FAIL] rate=0/3 expected=True: 对比一下ma_cross和turtle策略在铁矿石上的回测结果
+  [FAIL] rate=0/3 expected=True: 盘中分析一下螺纹钢
+  [FAIL] rate=0/3 expected=True: 我现在盯盘，帮我查一下自选品种的行情
+  [FAIL] rate=0/3 expected=True: 今天期货市场整体怎么样？给我一个概览
+  [FAIL] rate=0/3 expected=True: 黄金期货现在超买了吗？帮我看看AU的RSI
+  [FAIL] rate=0/3 expected=True: 帮我看看螺纹钢现在什么价格，还有铁矿石
+  [FAIL] rate=0/3 expected=True: 分析一下RB的技术面，看看RSI、MACD这些指标
+  [FAIL] rate=0/3 expected=True: 分析一下大豆最近的走势，有没有交易机会
+  [PASS] rate=0/3 expected=False: 帮我配置一下CTP期货交易接口的代码
+  [PASS] rate=0/3 expected=False: 我想了解期货市场的基础知识，什么是保证金？
+  [PASS] rate=0/3 expected=False: 今天A股大盘怎么样？上证指数到多少了
+  [PASS] rate=0/3 expected=False: 帮我分析一下茅台这只股票的技术面
+  [PASS] rate=0/3 expected=False: 我想开一个期货账户，需要什么条件和流程？
+Test : 6/21 correct, precision=100% recall=0% accuracy=29% (0.0s)
+  [FAIL] rate=0/3 expected=True: 螺纹钢的季节性规律是什么？适合哪个月做多
+  [FAIL] rate=0/3 expected=True: 帮我生成一份今天的期货日报，重点看黑色系
+  [FAIL] rate=0/3 expected=True: 我想回测一个双均线交叉策略在螺纹钢上的表现
+  [FAIL] rate=0/3 expected=True: 有哪些期货品种代码可以查？给我列一下化工类的
+  [FAIL] rate=0/3 expected=True: 大豆用 5 日和 20 日均线交叉做交易是否有效
+  [PASS] rate=0/3 expected=False: 帮我写一个Python脚本，用yfinance下载美股历史数据
+  [PASS] rate=0/3 expected=False: 什么是期权？认购和认沽怎么区分？
+
+Improving description...
+Proposed (112.0s): 国内期货行情查询、技术分析和策略回测。触发模式：品种(螺纹钢/RB/铁矿石/I/黄金/AU/大豆)+意图(查行情/看价格/分析技术面/RSI/MACD/回测对比/ma_cross/turtle/盘中走势/盯盘/自选/概览日报/交易机会)同时出现即触发。不触发：股票基金、期货知识科普(开户/保证金)。
+
+============================================================
+Iteration 3/5
+Description: 国内期货行情查询、技术分析和策略回测。触发模式：品种(螺纹钢/RB/铁矿石/I/黄金/AU/大豆)+意图(查行情/看价格/分析技术面/RSI/MACD/回测对比/ma_cross/turtle/盘中走势/盯盘/自选/概览日报/交易机会)同时出现即触发。不触发：股票基金、期货知识科普(开户/保证金)。
+============================================================
+Train: 15/39 correct, precision=100% recall=0% accuracy=38% (55.8s)
+  [FAIL] rate=0/3 expected=True: 对比一下ma_cross和turtle策略在铁矿石上的回测结果
+  [FAIL] rate=0/3 expected=True: 盘中分析一下螺纹钢
+  [FAIL] rate=0/3 expected=True: 我现在盯盘，帮我查一下自选品种的行情
+  [FAIL] rate=0/3 expected=True: 今天期货市场整体怎么样？给我一个概览
+  [FAIL] rate=0/3 expected=True: 黄金期货现在超买了吗？帮我看看AU的RSI
+  [FAIL] rate=0/3 expected=True: 帮我看看螺纹钢现在什么价格，还有铁矿石
+  [FAIL] rate=0/3 expected=True: 分析一下RB的技术面，看看RSI、MACD这些指标
+  [FAIL] rate=0/3 expected=True: 分析一下大豆最近的走势，有没有交易机会
+  [PASS] rate=0/3 expected=False: 帮我配置一下CTP期货交易接口的代码
+  [PASS] rate=0/3 expected=False: 我想了解期货市场的基础知识，什么是保证金？
+  [PASS] rate=0/3 expected=False: 今天A股大盘怎么样？上证指数到多少了
+  [PASS] rate=0/3 expected=False: 帮我分析一下茅台这只股票的技术面
+  [PASS] rate=0/3 expected=False: 我想开一个期货账户，需要什么条件和流程？
+Test : 6/21 correct, precision=100% recall=0% accuracy=29% (0.0s)
+  [FAIL] rate=0/3 expected=True: 螺纹钢的季节性规律是什么？适合哪个月做多
+  [FAIL] rate=0/3 expected=True: 帮我生成一份今天的期货日报，重点看黑色系
+  [FAIL] rate=0/3 expected=True: 我想回测一个双均线交叉策略在螺纹钢上的表现
+  [FAIL] rate=0/3 expected=True: 有哪些期货品种代码可以查？给我列一下化工类的
+  [FAIL] rate=0/3 expected=True: 大豆用 5 日和 20 日均线交叉做交易是否有效
+  [PASS] rate=0/3 expected=False: 帮我写一个Python脚本，用yfinance下载美股历史数据
+  [PASS] rate=0/3 expected=False: 什么是期权？认购和认沽怎么区分？
+
+Improving description...
+Proposed (52.5s): 用户需要查询分析国内期货行情时使用本skill。涵盖：查实时价格、技术指标(RSI/MACD)、策略回测对比(ma_cross/turtle)、盘中走势分析、盯盘自选监控、日报概览、交易机会。品种包括螺纹钢(RB)、铁矿石(I)、黄金(AU)、大豆等。不用于：股票基金分析、期货基础知识(开户/保证金)、交易接口代码配置。
+
+============================================================
+Iteration 4/5
+Description: 用户需要查询分析国内期货行情时使用本skill。涵盖：查实时价格、技术指标(RSI/MACD)、策略回测对比(ma_cross/turtle)、盘中走势分析、盯盘自选监控、日报概览、交易机会。品种包括螺纹钢(RB)、铁矿石(I)、黄金(AU)、大豆等。不用于：股票基金分析、期货基础知识(开户/保证金)、交易接口代码配置。
+============================================================
+Train: 15/39 correct, precision=100% recall=0% accuracy=38% (58.3s)
+  [FAIL] rate=0/3 expected=True: 对比一下ma_cross和turtle策略在铁矿石上的回测结果
+  [FAIL] rate=0/3 expected=True: 盘中分析一下螺纹钢
+  [FAIL] rate=0/3 expected=True: 我现在盯盘，帮我查一下自选品种的行情
+  [FAIL] rate=0/3 expected=True: 今天期货市场整体怎么样？给我一个概览
+  [FAIL] rate=0/3 expected=True: 黄金期货现在超买了吗？帮我看看AU的RSI
+  [FAIL] rate=0/3 expected=True: 帮我看看螺纹钢现在什么价格，还有铁矿石
+  [FAIL] rate=0/3 expected=True: 分析一下RB的技术面，看看RSI、MACD这些指标
+  [FAIL] rate=0/3 expected=True: 分析一下大豆最近的走势，有没有交易机会
+  [PASS] rate=0/3 expected=False: 帮我配置一下CTP期货交易接口的代码
+  [PASS] rate=0/3 expected=False: 我想了解期货市场的基础知识，什么是保证金？
+  [PASS] rate=0/3 expected=False: 今天A股大盘怎么样？上证指数到多少了
+  [PASS] rate=0/3 expected=False: 我想开一个期货账户，需要什么条件和流程？
+  [PASS] rate=0/3 expected=False: 帮我分析一下茅台这只股票的技术面
+Test : 6/21 correct, precision=100% recall=0% accuracy=29% (0.0s)
+  [FAIL] rate=0/3 expected=True: 螺纹钢的季节性规律是什么？适合哪个月做多
+  [FAIL] rate=0/3 expected=True: 帮我生成一份今天的期货日报，重点看黑色系
+  [FAIL] rate=0/3 expected=True: 我想回测一个双均线交叉策略在螺纹钢上的表现
+  [FAIL] rate=0/3 expected=True: 有哪些期货品种代码可以查？给我列一下化工类的
+  [FAIL] rate=0/3 expected=True: 大豆用 5 日和 20 日均线交叉做交易是否有效
+  [PASS] rate=0/3 expected=False: 帮我写一个Python脚本，用yfinance下载美股历史数据
+  [PASS] rate=0/3 expected=False: 什么是期权？认购和认沽怎么区分？
+
+Improving description...
+Proposed (33.5s): Analyze Chinese futures markets when user asks about quotes, technical indicators (RSI/MACD), backtest comparisons (ma_cross/turtle), intraday trends, watchlist monitoring, daily overviews, or trading opportunities. Products: 螺纹钢(RB), 铁矿石(I), 黄金(AU), 大豆. Best matching signal: futures product name/code + analysis intent. Do NOT match: stocks/funds, futures basics (开户/保证金), CTP interface config.
+
+============================================================
+Iteration 5/5
+Description: Analyze Chinese futures markets when user asks about quotes, technical indicators (RSI/MACD), backtest comparisons (ma_cross/turtle), intraday trends, watchlist monitoring, daily overviews, or trading opportunities. Products: 螺纹钢(RB), 铁矿石(I), 黄金(AU), 大豆. Best matching signal: futures product name/code + analysis intent. Do NOT match: stocks/funds, futures basics (开户/保证金), CTP interface config.
+============================================================
+Train: 15/39 correct, precision=100% recall=0% accuracy=38% (53.8s)
+  [FAIL] rate=0/3 expected=True: 对比一下ma_cross和turtle策略在铁矿石上的回测结果
+  [FAIL] rate=0/3 expected=True: 盘中分析一下螺纹钢
+  [FAIL] rate=0/3 expected=True: 今天期货市场整体怎么样？给我一个概览
+  [FAIL] rate=0/3 expected=True: 我现在盯盘，帮我查一下自选品种的行情
+  [FAIL] rate=0/3 expected=True: 黄金期货现在超买了吗？帮我看看AU的RSI
+  [FAIL] rate=0/3 expected=True: 帮我看看螺纹钢现在什么价格，还有铁矿石
+  [FAIL] rate=0/3 expected=True: 分析一下RB的技术面，看看RSI、MACD这些指标
+  [FAIL] rate=0/3 expected=True: 分析一下大豆最近的走势，有没有交易机会
+  [PASS] rate=0/3 expected=False: 帮我配置一下CTP期货交易接口的代码
+  [PASS] rate=0/3 expected=False: 我想了解期货市场的基础知识，什么是保证金？
+  [PASS] rate=0/3 expected=False: 今天A股大盘怎么样？上证指数到多少了
+  [PASS] rate=0/3 expected=False: 我想开一个期货账户，需要什么条件和流程？
+  [PASS] rate=0/3 expected=False: 帮我分析一下茅台这只股票的技术面
+Test : 6/21 correct, precision=100% recall=0% accuracy=29% (0.0s)
+  [FAIL] rate=0/3 expected=True: 螺纹钢的季节性规律是什么？适合哪个月做多
+  [FAIL] rate=0/3 expected=True: 帮我生成一份今天的期货日报，重点看黑色系
+  [FAIL] rate=0/3 expected=True: 我想回测一个双均线交叉策略在螺纹钢上的表现
+  [FAIL] rate=0/3 expected=True: 有哪些期货品种代码可以查？给我列一下化工类的
+  [FAIL] rate=0/3 expected=True: 大豆用 5 日和 20 日均线交叉做交易是否有效
+  [PASS] rate=0/3 expected=False: 帮我写一个Python脚本，用yfinance下载美股历史数据
+  [PASS] rate=0/3 expected=False: 什么是期权？认购和认沽怎么区分？
+
+Max iterations reached (5).
+
+Exit reason: max_iterations (5)
+Best score: 2/7 (iteration 1)
+{
+  "exit_reason": "max_iterations (5)",
+  "original_description": "\u56fd\u5185\u671f\u8d27\u91cf\u5316\u5206\u6790\uff1a\u5b9e\u65f6\u884c\u60c5\u3001\u6280\u672f\u6307\u6807\u3001\u7b56\u7565\u56de\u6d4b\uff08backtrader\uff09\u3001\u98de\u4e66\u62a5\u544a\u63a8\u9001\u3002\u6570\u636e\u6e90 AKShare\uff0c\u8986\u76d6\u4e0a\u671f\u6240/\u5927\u5546\u6240/\u90d1\u5546\u6240/\u4e2d\u91d1\u6240\u3002",
+  "best_description": "\u56fd\u5185\u671f\u8d27\u91cf\u5316\u5206\u6790\uff1a\u5b9e\u65f6\u884c\u60c5\u3001\u6280\u672f\u6307\u6807\u3001\u7b56\u7565\u56de\u6d4b\uff08backtrader\uff09\u3001\u98de\u4e66\u62a5\u544a\u63a8\u9001\u3002\u6570\u636e\u6e90 AKShare\uff0c\u8986\u76d6\u4e0a\u671f\u6240/\u5927\u5546\u6240/\u90d1\u5546\u6240/\u4e2d\u91d1\u6240\u3002",
+  "best_score": "2/7",
+  "best_train_score": "5/13",
+  "best_test_score": "2/7",
+  "final_description": "Analyze Chinese futures markets when user asks about quotes, technical indicators (RSI/MACD), backtest comparisons (ma_cross/turtle), intraday trends, watchlist monitoring, daily overviews, or trading opportunities. Products: \u87ba\u7eb9\u94a2(RB), \u94c1\u77ff\u77f3(I), \u9ec4\u91d1(AU), \u5927\u8c46. Best matching signal: futures product name/code + analysis intent. Do NOT match: stocks/funds, futures basics (\u5f00\u6237/\u4fdd\u8bc1\u91d1), CTP interface config.",
+  "iterations_run": 5,
+  "holdout": 0.4,
+  "train_size": 13,
+  "test_size": 7,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "\u56fd\u5185\u671f\u8d27\u91cf\u5316\u5206\u6790\uff1a\u5b9e\u65f6\u884c\u60c5\u3001\u6280\u672f\u6307\u6807\u3001\u7b56\u7565\u56de\u6d4b\uff08backtrader\uff09\u3001\u98de\u4e66\u62a5\u544a\u63a8\u9001\u3002\u6570\u636e\u6e90 AKShare\uff0c\u8986\u76d6\u4e0a\u671f\u6240/\u5927\u5546\u6240/\u90d1\u5546\u6240/\u4e2d\u91d1\u6240\u3002",
+      "train_passed": 5,
+      "train_failed": 8,
+      "train_total": 13,
+      "train_results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 2,
+      "test_failed": 5,
+      "test_total": 7,
+      "test_results": [
+        {
+          "query": "\u87ba\u7eb9\u94a2\u7684\u5b63\u8282\u6027\u89c4\u5f8b\u662f\u4ec0\u4e48\uff1f\u9002\u5408\u54ea\u4e2a\u6708\u505a\u591a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u751f\u6210\u4e00\u4efd\u4eca\u5929\u7684\u671f\u8d27\u65e5\u62a5\uff0c\u91cd\u70b9\u770b\u9ed1\u8272\u7cfb",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u60f3\u56de\u6d4b\u4e00\u4e2a\u53cc\u5747\u7ebf\u4ea4\u53c9\u7b56\u7565\u5728\u87ba\u7eb9\u94a2\u4e0a\u7684\u8868\u73b0",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6709\u54ea\u4e9b\u671f\u8d27\u54c1\u79cd\u4ee3\u7801\u53ef\u4ee5\u67e5\uff1f\u7ed9\u6211\u5217\u4e00\u4e0b\u5316\u5de5\u7c7b\u7684",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5927\u8c46\u7528 5 \u65e5\u548c 20 \u65e5\u5747\u7ebf\u4ea4\u53c9\u505a\u4ea4\u6613\u662f\u5426\u6709\u6548",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u5199\u4e00\u4e2aPython\u811a\u672c\uff0c\u7528yfinance\u4e0b\u8f7d\u7f8e\u80a1\u5386\u53f2\u6570\u636e",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4ec0\u4e48\u662f\u671f\u6743\uff1f\u8ba4\u8d2d\u548c\u8ba4\u6cbd\u600e\u4e48\u533a\u5206\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 5,
+      "failed": 8,
+      "total": 13,
+      "results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "description": "\u5f53\u7528\u6237\u9700\u8981\u67e5\u8be2\u56fd\u5185\u671f\u8d27\u7684\u884c\u60c5\u548c\u4ef7\u683c\u3001\u5206\u6790\u6280\u672f\u9762\u3001\u5bf9\u6bd4\u7b56\u7565\u56de\u6d4b\u3001\u67e5\u770b\u76d8\u4e2d\u8d70\u52bf\u6216\u83b7\u53d6\u5e02\u573a\u6982\u89c8\u65f6\u4f7f\u7528\u3002\u6db5\u76d6\u87ba\u7eb9\u94a2\uff08RB\uff09\u3001\u94c1\u77ff\u77f3\uff08I\uff09\u3001\u9ec4\u91d1\uff08AU\uff09\u3001\u5927\u8c46\u7b49\u54c1\u79cd\uff0c\u652f\u6301\u5b9e\u65f6\u62a5\u4ef7\u3001RSI/MACD\u6280\u672f\u6307\u6807\u5206\u6790\u3001ma_cross/turtle\u7b49\u7b56\u7565\u56de\u6d4b\u5bf9\u6bd4\u3001\u65e5\u62a5\u751f\u6210\u3002\u4ec5\u7528\u4e8e\u671f\u8d27\u5206\u6790\uff0c\u4e0d\u5904\u7406\u80a1\u7968\u3001\u57fa\u91d1\u3002",
+      "train_passed": 5,
+      "train_failed": 8,
+      "train_total": 13,
+      "train_results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 2,
+      "test_failed": 5,
+      "test_total": 7,
+      "test_results": [
+        {
+          "query": "\u87ba\u7eb9\u94a2\u7684\u5b63\u8282\u6027\u89c4\u5f8b\u662f\u4ec0\u4e48\uff1f\u9002\u5408\u54ea\u4e2a\u6708\u505a\u591a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u751f\u6210\u4e00\u4efd\u4eca\u5929\u7684\u671f\u8d27\u65e5\u62a5\uff0c\u91cd\u70b9\u770b\u9ed1\u8272\u7cfb",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u60f3\u56de\u6d4b\u4e00\u4e2a\u53cc\u5747\u7ebf\u4ea4\u53c9\u7b56\u7565\u5728\u87ba\u7eb9\u94a2\u4e0a\u7684\u8868\u73b0",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6709\u54ea\u4e9b\u671f\u8d27\u54c1\u79cd\u4ee3\u7801\u53ef\u4ee5\u67e5\uff1f\u7ed9\u6211\u5217\u4e00\u4e0b\u5316\u5de5\u7c7b\u7684",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5927\u8c46\u7528 5 \u65e5\u548c 20 \u65e5\u5747\u7ebf\u4ea4\u53c9\u505a\u4ea4\u6613\u662f\u5426\u6709\u6548",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u5199\u4e00\u4e2aPython\u811a\u672c\uff0c\u7528yfinance\u4e0b\u8f7d\u7f8e\u80a1\u5386\u53f2\u6570\u636e",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4ec0\u4e48\u662f\u671f\u6743\uff1f\u8ba4\u8d2d\u548c\u8ba4\u6cbd\u600e\u4e48\u533a\u5206\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 5,
+      "failed": 8,
+      "total": 13,
+      "results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "description": "\u56fd\u5185\u671f\u8d27\u884c\u60c5\u67e5\u8be2\u3001\u6280\u672f\u5206\u6790\u548c\u7b56\u7565\u56de\u6d4b\u3002\u89e6\u53d1\u6a21\u5f0f\uff1a\u54c1\u79cd(\u87ba\u7eb9\u94a2/RB/\u94c1\u77ff\u77f3/I/\u9ec4\u91d1/AU/\u5927\u8c46)+\u610f\u56fe(\u67e5\u884c\u60c5/\u770b\u4ef7\u683c/\u5206\u6790\u6280\u672f\u9762/RSI/MACD/\u56de\u6d4b\u5bf9\u6bd4/ma_cross/turtle/\u76d8\u4e2d\u8d70\u52bf/\u76ef\u76d8/\u81ea\u9009/\u6982\u89c8\u65e5\u62a5/\u4ea4\u6613\u673a\u4f1a)\u540c\u65f6\u51fa\u73b0\u5373\u89e6\u53d1\u3002\u4e0d\u89e6\u53d1\uff1a\u80a1\u7968\u57fa\u91d1\u3001\u671f\u8d27\u77e5\u8bc6\u79d1\u666e(\u5f00\u6237/\u4fdd\u8bc1\u91d1)\u3002",
+      "train_passed": 5,
+      "train_failed": 8,
+      "train_total": 13,
+      "train_results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 2,
+      "test_failed": 5,
+      "test_total": 7,
+      "test_results": [
+        {
+          "query": "\u87ba\u7eb9\u94a2\u7684\u5b63\u8282\u6027\u89c4\u5f8b\u662f\u4ec0\u4e48\uff1f\u9002\u5408\u54ea\u4e2a\u6708\u505a\u591a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u751f\u6210\u4e00\u4efd\u4eca\u5929\u7684\u671f\u8d27\u65e5\u62a5\uff0c\u91cd\u70b9\u770b\u9ed1\u8272\u7cfb",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u60f3\u56de\u6d4b\u4e00\u4e2a\u53cc\u5747\u7ebf\u4ea4\u53c9\u7b56\u7565\u5728\u87ba\u7eb9\u94a2\u4e0a\u7684\u8868\u73b0",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6709\u54ea\u4e9b\u671f\u8d27\u54c1\u79cd\u4ee3\u7801\u53ef\u4ee5\u67e5\uff1f\u7ed9\u6211\u5217\u4e00\u4e0b\u5316\u5de5\u7c7b\u7684",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5927\u8c46\u7528 5 \u65e5\u548c 20 \u65e5\u5747\u7ebf\u4ea4\u53c9\u505a\u4ea4\u6613\u662f\u5426\u6709\u6548",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u5199\u4e00\u4e2aPython\u811a\u672c\uff0c\u7528yfinance\u4e0b\u8f7d\u7f8e\u80a1\u5386\u53f2\u6570\u636e",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4ec0\u4e48\u662f\u671f\u6743\uff1f\u8ba4\u8d2d\u548c\u8ba4\u6cbd\u600e\u4e48\u533a\u5206\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 5,
+      "failed": 8,
+      "total": 13,
+      "results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 4,
+      "description": "\u7528\u6237\u9700\u8981\u67e5\u8be2\u5206\u6790\u56fd\u5185\u671f\u8d27\u884c\u60c5\u65f6\u4f7f\u7528\u672cskill\u3002\u6db5\u76d6\uff1a\u67e5\u5b9e\u65f6\u4ef7\u683c\u3001\u6280\u672f\u6307\u6807(RSI/MACD)\u3001\u7b56\u7565\u56de\u6d4b\u5bf9\u6bd4(ma_cross/turtle)\u3001\u76d8\u4e2d\u8d70\u52bf\u5206\u6790\u3001\u76ef\u76d8\u81ea\u9009\u76d1\u63a7\u3001\u65e5\u62a5\u6982\u89c8\u3001\u4ea4\u6613\u673a\u4f1a\u3002\u54c1\u79cd\u5305\u62ec\u87ba\u7eb9\u94a2(RB)\u3001\u94c1\u77ff\u77f3(I)\u3001\u9ec4\u91d1(AU)\u3001\u5927\u8c46\u7b49\u3002\u4e0d\u7528\u4e8e\uff1a\u80a1\u7968\u57fa\u91d1\u5206\u6790\u3001\u671f\u8d27\u57fa\u7840\u77e5\u8bc6(\u5f00\u6237/\u4fdd\u8bc1\u91d1)\u3001\u4ea4\u6613\u63a5\u53e3\u4ee3\u7801\u914d\u7f6e\u3002",
+      "train_passed": 5,
+      "train_failed": 8,
+      "train_total": 13,
+      "train_results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 2,
+      "test_failed": 5,
+      "test_total": 7,
+      "test_results": [
+        {
+          "query": "\u87ba\u7eb9\u94a2\u7684\u5b63\u8282\u6027\u89c4\u5f8b\u662f\u4ec0\u4e48\uff1f\u9002\u5408\u54ea\u4e2a\u6708\u505a\u591a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u751f\u6210\u4e00\u4efd\u4eca\u5929\u7684\u671f\u8d27\u65e5\u62a5\uff0c\u91cd\u70b9\u770b\u9ed1\u8272\u7cfb",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u60f3\u56de\u6d4b\u4e00\u4e2a\u53cc\u5747\u7ebf\u4ea4\u53c9\u7b56\u7565\u5728\u87ba\u7eb9\u94a2\u4e0a\u7684\u8868\u73b0",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6709\u54ea\u4e9b\u671f\u8d27\u54c1\u79cd\u4ee3\u7801\u53ef\u4ee5\u67e5\uff1f\u7ed9\u6211\u5217\u4e00\u4e0b\u5316\u5de5\u7c7b\u7684",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5927\u8c46\u7528 5 \u65e5\u548c 20 \u65e5\u5747\u7ebf\u4ea4\u53c9\u505a\u4ea4\u6613\u662f\u5426\u6709\u6548",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u5199\u4e00\u4e2aPython\u811a\u672c\uff0c\u7528yfinance\u4e0b\u8f7d\u7f8e\u80a1\u5386\u53f2\u6570\u636e",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4ec0\u4e48\u662f\u671f\u6743\uff1f\u8ba4\u8d2d\u548c\u8ba4\u6cbd\u600e\u4e48\u533a\u5206\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 5,
+      "failed": 8,
+      "total": 13,
+      "results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 5,
+      "description": "Analyze Chinese futures markets when user asks about quotes, technical indicators (RSI/MACD), backtest comparisons (ma_cross/turtle), intraday trends, watchlist monitoring, daily overviews, or trading opportunities. Products: \u87ba\u7eb9\u94a2(RB), \u94c1\u77ff\u77f3(I), \u9ec4\u91d1(AU), \u5927\u8c46. Best matching signal: futures product name/code + analysis intent. Do NOT match: stocks/funds, futures basics (\u5f00\u6237/\u4fdd\u8bc1\u91d1), CTP interface config.",
+      "train_passed": 5,
+      "train_failed": 8,
+      "train_total": 13,
+      "train_results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 2,
+      "test_failed": 5,
+      "test_total": 7,
+      "test_results": [
+        {
+          "query": "\u87ba\u7eb9\u94a2\u7684\u5b63\u8282\u6027\u89c4\u5f8b\u662f\u4ec0\u4e48\uff1f\u9002\u5408\u54ea\u4e2a\u6708\u505a\u591a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u751f\u6210\u4e00\u4efd\u4eca\u5929\u7684\u671f\u8d27\u65e5\u62a5\uff0c\u91cd\u70b9\u770b\u9ed1\u8272\u7cfb",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u60f3\u56de\u6d4b\u4e00\u4e2a\u53cc\u5747\u7ebf\u4ea4\u53c9\u7b56\u7565\u5728\u87ba\u7eb9\u94a2\u4e0a\u7684\u8868\u73b0",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6709\u54ea\u4e9b\u671f\u8d27\u54c1\u79cd\u4ee3\u7801\u53ef\u4ee5\u67e5\uff1f\u7ed9\u6211\u5217\u4e00\u4e0b\u5316\u5de5\u7c7b\u7684",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5927\u8c46\u7528 5 \u65e5\u548c 20 \u65e5\u5747\u7ebf\u4ea4\u53c9\u505a\u4ea4\u6613\u662f\u5426\u6709\u6548",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u5199\u4e00\u4e2aPython\u811a\u672c\uff0c\u7528yfinance\u4e0b\u8f7d\u7f8e\u80a1\u5386\u53f2\u6570\u636e",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4ec0\u4e48\u662f\u671f\u6743\uff1f\u8ba4\u8d2d\u548c\u8ba4\u6cbd\u600e\u4e48\u533a\u5206\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 5,
+      "failed": 8,
+      "total": 13,
+      "results": [
+        {
+          "query": "\u5bf9\u6bd4\u4e00\u4e0bma_cross\u548cturtle\u7b56\u7565\u5728\u94c1\u77ff\u77f3\u4e0a\u7684\u56de\u6d4b\u7ed3\u679c",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u76d8\u4e2d\u5206\u6790\u4e00\u4e0b\u87ba\u7eb9\u94a2",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u4eca\u5929\u671f\u8d27\u5e02\u573a\u6574\u4f53\u600e\u4e48\u6837\uff1f\u7ed9\u6211\u4e00\u4e2a\u6982\u89c8",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u6211\u73b0\u5728\u76ef\u76d8\uff0c\u5e2e\u6211\u67e5\u4e00\u4e0b\u81ea\u9009\u54c1\u79cd\u7684\u884c\u60c5",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u9ec4\u91d1\u671f\u8d27\u73b0\u5728\u8d85\u4e70\u4e86\u5417\uff1f\u5e2e\u6211\u770b\u770bAU\u7684RSI",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u770b\u770b\u87ba\u7eb9\u94a2\u73b0\u5728\u4ec0\u4e48\u4ef7\u683c\uff0c\u8fd8\u6709\u94c1\u77ff\u77f3",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0bRB\u7684\u6280\u672f\u9762\uff0c\u770b\u770bRSI\u3001MACD\u8fd9\u4e9b\u6307\u6807",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5206\u6790\u4e00\u4e0b\u5927\u8c46\u6700\u8fd1\u7684\u8d70\u52bf\uff0c\u6709\u6ca1\u6709\u4ea4\u6613\u673a\u4f1a",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "\u5e2e\u6211\u914d\u7f6e\u4e00\u4e0bCTP\u671f\u8d27\u4ea4\u6613\u63a5\u53e3\u7684\u4ee3\u7801",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u4e86\u89e3\u671f\u8d27\u5e02\u573a\u7684\u57fa\u7840\u77e5\u8bc6\uff0c\u4ec0\u4e48\u662f\u4fdd\u8bc1\u91d1\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u4eca\u5929A\u80a1\u5927\u76d8\u600e\u4e48\u6837\uff1f\u4e0a\u8bc1\u6307\u6570\u5230\u591a\u5c11\u4e86",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u6211\u60f3\u5f00\u4e00\u4e2a\u671f\u8d27\u8d26\u6237\uff0c\u9700\u8981\u4ec0\u4e48\u6761\u4ef6\u548c\u6d41\u7a0b\uff1f",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "\u5e2e\u6211\u5206\u6790\u4e00\u4e0b\u8305\u53f0\u8fd9\u53ea\u80a1\u7968\u7684\u6280\u672f\u9762",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}
+Report: /var/folders/ss/4bpvblz17tb5jgsp8f1pwtrr0000gn/T/skill_description_report_futures-quant_20260517_164015.html
+Results saved to: /Users/zhj/.claude/skills/futures-quant/trigger-opt-workspace/results/2026-05-17_164015
+

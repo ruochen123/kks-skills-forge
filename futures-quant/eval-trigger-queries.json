@@ -1,0 +1,82 @@
+[
+  {
+    "query": "帮我看看螺纹钢现在什么价格，还有铁矿石",
+    "should_trigger": true
+  },
+  {
+    "query": "分析一下RB的技术面，看看RSI、MACD这些指标",
+    "should_trigger": true
+  },
+  {
+    "query": "我想回测一个双均线交叉策略在螺纹钢上的表现",
+    "should_trigger": true
+  },
+  {
+    "query": "今天期货市场整体怎么样？给我一个概览",
+    "should_trigger": true
+  },
+  {
+    "query": "黄金期货现在超买了吗？帮我看看AU的RSI",
+    "should_trigger": true
+  },
+  {
+    "query": "对比一下ma_cross和turtle策略在铁矿石上的回测结果",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我生成一份今天的期货日报，重点看黑色系",
+    "should_trigger": true
+  },
+  {
+    "query": "螺纹钢的季节性规律是什么？适合哪个月做多",
+    "should_trigger": true
+  },
+  {
+    "query": "我现在盯盘，帮我查一下自选品种的行情",
+    "should_trigger": true
+  },
+  {
+    "query": "有哪些期货品种代码可以查？给我列一下化工类的",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我分析一下茅台这只股票的技术面",
+    "should_trigger": false
+  },
+  {
+    "query": "我想了解期货市场的基础知识，什么是保证金？",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我写一个Python脚本，用yfinance下载美股历史数据",
+    "should_trigger": false
+  },
+  {
+    "query": "分析一下比特币最近的走势，有没有交易机会",
+    "should_trigger": false
+  },
+  {
+    "query": "什么是期权？认购和认沽怎么区分？",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我配置一下CTP期货交易接口的代码",
+    "should_trigger": false
+  },
+  {
+    "query": "今天A股大盘怎么样？上证指数到多少了",
+    "should_trigger": false
+  },
+  {
+    "query": "我想开一个期货账户，需要什么条件和流程？",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我写一篇关于期货量化交易的学术论文大纲",
+    "should_trigger": false
+  },
+  {
+    "query": "美元指数最近走势怎么样，分析一下",
+    "should_trigger": false
+  }
+]
