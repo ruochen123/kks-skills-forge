@@ -47,6 +47,7 @@ PERIOD = [
 ITEM_RE = re.compile(r"(?:^|[。；\n])[\s　]*([一二三四五六七八九十])是([^\n]{0,14})")
 
 ORDER = {"ERROR": 0, "WARN": 1, "INFO": 2}
+CN_NUM = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
 
 
 def line_of(text, pos):
@@ -66,6 +67,37 @@ def run(raw, quiet=False):
     if len(buckets) > 1:
         alltok = "、".join(t for toks in buckets.values() for t in toks)
         issues.append(("WARN", "时间口径", 0, alltok, "多个时间口径并存，确认全文统一（一个口径到底）"))
+
+    # 重复段落检测
+    paras = [ln.strip() for ln in raw.splitlines() if ln.strip()]
+    seen = {}
+    for p in paras:
+        if len(p) >= 4:
+            if p in seen:
+                issues.append(("WARN", "重复段落", 0, p[:18], "存在完全相同的段落，删并其一或核对意图"))
+            else:
+                seen[p] = True
+
+    # 同段分点序号重复（如一段内出现两个“二是”）
+    for p in paras:
+        nums = re.findall(r"(?:^|[。；，,])[ \t　]*([一二三四五六七八九十])是", p)
+        if len(nums) != len(set(nums)):
+            dup = "、".join(sorted(set(n for n in nums if nums.count(n) > 1)))
+            issues.append(("WARN", "分点序号", 0, dup + "是", "同一段内分点序号重复"))
+
+    # 小节序号连续/重复检查（按一级标题“一、二、三、”分组）
+    section_seq = []
+    for p in paras:
+        if re.match(r"^[一二三四五六七八九十]+、", p):
+            section_seq = []
+            continue
+        m = re.match(r"^（([一二三四五六七八九十]+)）", p)
+        if m:
+            n = CN_NUM.get(m.group(1), 0)
+            exp = len(section_seq) + 1
+            if n != exp:
+                issues.append(("WARN", "小节序号", 0, f"（{m.group(1)}）", f"小节序号不连续或重复，此处应为第{exp}项"))
+            section_seq.append(n)
 
     issues.sort(key=lambda x: (ORDER[x[0]], x[2], x[1]))
     shown = [i for i in issues if not (quiet and i[0] == "INFO")]
